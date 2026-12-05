@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sailor Race Guide · 75th Trofeo Ciutat de Palma</title>
+<meta name="description" content="Unofficial race guide for young Optimist sailors: must-know rules, flags, start, course and kit check. The Notice Board always wins.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sailor Race Guide · 75th Trofeo Ciutat de Palma">
+<meta property="og:description" content="Unofficial race guide for young Optimist sailors: must-know rules, flags, start, course and kit check. The Notice Board always wins.">
+<style>
+  :root {
+    --bg: #f3f5f8;
+    --card: #ffffff;
+    --ink: #0c1c2e;
+    --soft: #4d5d70;
+    --line: #dbe1e8;
+    --navy: #0a1f38;
+    --navy2: #12335a;
+    --orange: #f2600c;
+    --blue: #1763d6;
+    --green: #128a4a;
+    --red: #d42a2a;
+    --yellow: #f4c20d;
+    --warn-bg: #fff4e0;
+    --warn-line: #f0b44a;
+    --chip: #e6ebf1;
+    --btn: #12335a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #08131f;
+      --card: #10202f;
+      --ink: #eaf0f6;
+      --soft: #9fb0c2;
+      --line: #223548;
+      --navy: #050e18;
+      --navy2: #0e2946;
+      --warn-bg: #2b2212;
+      --warn-line: #8a6a1f;
+      --chip: #1a2d40;
+      --blue: #6fa8ff;
+      --btn: #9cc3ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+  /* top strip */
+  .strip {
+    background: var(--orange); color: #fff; font-size: 13px; font-weight: 600;
+    padding: 7px 16px; text-align: center; line-height: 1.35;
+  }
+
+  /* hero */
+  header.hero {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy2) 100%);
+    color: #fff; padding: 30px 0 26px;
+  }
+  .kicker { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #9cc3ff; font-weight: 700; }
+  h1 { font-size: clamp(30px, 8vw, 46px); line-height: 1.05; margin: 8px 0 10px; letter-spacing: -.02em; }
+  .hero p { margin: 0; color: #c9d8ea; max-width: 34em; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 20px; }
+  .fact { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 10px 12px; }
+  .fact b { display: block; font-size: 22px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .fact span { font-size: 12.5px; color: #b9cbe0; }
+
+  /* sticky nav */
+  nav.chips {
+    position: sticky; top: 0; z-index: 10; background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.chips .row { display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px; max-width: 760px; margin: 0 auto; scrollbar-width: none; }
+  nav.chips .row::-webkit-scrollbar { display: none; }
+  nav.chips a {
+    flex: none; text-decoration: none; color: var(--ink); background: var(--chip);
+    padding: 7px 13px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap;
+  }
+  nav.chips a:active { background: var(--orange); color: #fff; }
+
+  /* sections */
+  section { padding: 30px 0 6px; }
+  h2 { font-size: 25px; line-height: 1.15; margin: 0 0 4px; letter-spacing: -.01em; }
+  h2 .n { color: var(--orange); font-variant-numeric: tabular-nums; margin-right: 8px; }
+  .lede { color: var(--soft); margin: 0 0 16px; }
+  h3 { font-size: 18px; margin: 22px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: var(--blue); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+  .ref { font-size: 12px; color: var(--soft); font-weight: 600; white-space: nowrap; }
+
+  /* the big nine */
+  .must { counter-reset: must; display: grid; gap: 10px; }
+  .must .item {
+    counter-increment: must; background: var(--card); border: 1px solid var(--line);
+    border-left: 5px solid var(--orange); border-radius: 12px; padding: 13px 14px 13px 56px; position: relative;
+  }
+  .must .item::before {
+    content: counter(must); position: absolute; left: 14px; top: 12px;
+    width: 30px; height: 30px; border-radius: 50%; background: var(--navy2); color: #fff;
+    font-weight: 800; display: grid; place-items: center; font-size: 15px;
+  }
+  .must .item b.t { display: block; font-size: 17.5px; line-height: 1.25; }
+  .must .item span.d { color: var(--soft); font-size: 15.5px; }
+  .must .item.safety { border-left-color: var(--red); }
+
+  /* flags */
+  .tools { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+  button.toggle {
+    font: inherit; font-weight: 700; font-size: 14.5px; border: 2px solid var(--btn); background: transparent;
+    color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer;
+  }
+  button.toggle[aria-pressed="true"] { background: var(--navy2); color: #fff; }
+  .flags { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 620px) { .flags { grid-template-columns: 1fr 1fr; } }
+  .flag {
+    display: grid; grid-template-columns: 72px 1fr; gap: 14px; align-items: center;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px;
+  }
+  .flag svg { width: 72px; height: 48px; display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)); }
+  .flag .name { font-weight: 800; font-size: 16px; }
+  .flag .where { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--blue); }
+  .flag .means { font-size: 15.5px; color: var(--ink); transition: filter .15s; }
+  .flag.wide { grid-template-columns: 1fr; border-left: 5px solid var(--red); }
+  @media (min-width: 620px) { .flag.wide { grid-column: 1 / -1; grid-template-columns: auto 1fr; gap: 22px; } }
+  .combo { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .combo svg { width: 54px; height: 36px; }
+  .combo .stack { display: grid; gap: 4px; }
+  .combo .pair { display: flex; align-items: center; gap: 8px; }
+  .combo span, .combo .over, .combo .plus { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--soft); }
+  .combo .over { padding-left: 2px; }
+  .map { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px; margin-bottom: 12px; }
+  .map svg { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; color: var(--ink); }
+  body.quiz .flag { cursor: pointer; }
+  body.quiz .flag:not(.open) .means { filter: blur(7px); user-select: none; }
+  body.quiz .flag:not(.open) .means::after { content: ""; }
+
+  /* big numbers */
+  .nums { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (min-width: 620px) { .nums { grid-template-columns: repeat(4, 1fr); } }
+  .num { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .num b { display: block; font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .num b small { font-size: 14px; font-weight: 700; letter-spacing: 0; }
+  .num span { font-size: 13.5px; color: var(--soft); display: block; margin-top: 6px; line-height: 1.35; }
+
+  /* course strip */
+  .course { display: flex; align-items: stretch; gap: 6px; overflow-x: auto; padding-bottom: 6px; }
+  .leg { flex: 1 0 96px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 8px; text-align: center; }
+  .leg .m { font-size: 22px; font-weight: 800; }
+  .leg .s { font-size: 12.5px; color: var(--soft); line-height: 1.3; display: block; margin-top: 4px; }
+  .leg.start { border-top: 5px solid var(--orange); }
+  .leg.end { border-top: 5px solid var(--blue); }
+  .leg.mark { border-top: 5px solid var(--red); }
+  .arrow { align-self: center; color: var(--soft); font-weight: 800; flex: none; }
+  @media (max-width: 619px) {
+    .course { flex-direction: column; overflow: visible; }
+    .leg { flex: none; display: flex; align-items: baseline; gap: 12px; text-align: left; padding: 12px 14px; border-top: 0; border-left: 5px solid var(--red); }
+    .leg.start { border-top: 0; border-left-color: var(--orange); } .leg.end { border-top: 0; border-left-color: var(--blue); } .leg.mark { border-top: 0; }
+    .leg .s { margin-top: 0; font-size: 14px; }
+    .arrow { transform: rotate(90deg); align-self: flex-start; margin-left: 18px; line-height: 1; }
+  }
+
+  /* groups */
+  .dots { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 12px; }
+  .dot { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14.5px; background: var(--chip); border-radius: 999px; padding: 5px 12px 5px 8px; }
+  .dot i { width: 16px; height: 16px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,.2); }
+
+  /* penalties */
+  .pen { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 12px; background: var(--card); }
+  .pen .head { padding: 10px 16px; color: #fff; font-weight: 800; display: flex; justify-content: space-between; gap: 10px; }
+  .pen .body { padding: 12px 16px 6px; }
+  .p5 .head { background: #2f7d5b; } .p10 .head { background: #c57a00; } .p30 .head { background: #c9481a; } .pdsq .head { background: #a51d1d; }
+  .check { list-style: none; padding: 0; margin: 0 0 8px; }
+  .check li { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-bottom: 1px dashed var(--line); margin: 0; }
+  .check li:last-child { border-bottom: 0; }
+  .check input { width: 22px; height: 22px; flex: none; margin: 1px 0 0; accent-color: var(--green); }
+  .check label { cursor: pointer; }
+
+  /* help numbers */
+  .help { display: grid; gap: 10px; }
+  .help a.tel {
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; text-decoration: none;
+    background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--red); border-radius: 12px; padding: 13px 14px; color: var(--ink);
+  }
+  .help .who { font-weight: 800; }
+  .help .numb { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--red); }
+  .help .vhf { font-size: 13.5px; color: var(--soft); grid-column: 1 / -1; }
+
+  /* callouts */
+  .checkit {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 11px 14px; font-size: 14.5px; margin: 0 0 12px;
+  }
+  .checkit b { text-transform: uppercase; font-size: 12px; letter-spacing: .08em; display: block; margin-bottom: 2px; }
+  .extra { font-size: 14.5px; color: var(--soft); border-left: 3px solid var(--line); padding-left: 12px; margin: 0 0 12px; }
+
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 12px; }
+  summary { cursor: pointer; font-weight: 800; padding: 14px 16px; font-size: 17px; }
+  details .in { padding: 0 16px 8px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 15.5px; margin-bottom: 12px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--soft); }
+  td.code { font-weight: 800; white-space: nowrap; }
+
+  footer { color: var(--soft); font-size: 13.5px; padding: 26px 0 50px; }
+  @media print {
+    nav.chips, .tools, .strip { display: none; }
+    body { background: #fff; font-size: 12pt; }
+    details { border: 0; } details > .in { display: block; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">Unofficial summary for sailors. If this page and the Official Notice Board disagree, the Notice Board wins. Ask your coach.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Optimist · Bay of Palma · from 5 December 2026</div>
+    <h1>Your Race Guide<br>75th Trofeo Ciutat de Palma</h1>
+    <p>The Sailing Instructions are 14 pages of rule language. This is the same information, sorted by what you need on the water first.</p>
+    <div class="facts">
+      <div class="fact"><b>10:30</b><span>first warning signal, every day</span></div>
+      <div class="fact"><b>3</b><span>races planned per day (12 in total)</span></div>
+      <div class="fact"><b>VHF 69</b><span>race committee channel at sea</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chips" aria-label="Sections">
+  <div class="row">
+    <a href="#must">Top 9</a>
+    <a href="#flags">Flags</a>
+    <a href="#start">Start</a>
+    <a href="#course">Course</a>
+    <a href="#time">Time limits</a>
+    <a href="#groups">Groups</a>
+    <a href="#scoring">Scoring</a>
+    <a href="#kit">Kit check</a>
+    <a href="#protest">Protests</a>
+    <a href="#help">Help numbers</a>
+    <a href="#where">Where things are</a>
+    <a href="#coach">Coaches</a>
+    <a href="#gaps">Checked / open</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ TOP 9 ============ -->
+<section id="must">
+  <h2><span class="n">01</span>The 9 things to know before you launch</h2>
+  <p class="lede">If you only read one part, read this one. Every point here can cost you a race, points, or your safety.</p>
+
+  <div class="must">
+    <div class="item">
+      <b class="t">No flag D ashore, no launching.</b>
+      <span class="d">You may not leave the boat park until flag D goes up on the official flagpole. After D, the first warning comes at least 60 minutes later. <span class="ref">SI 3.2.2</span></span>
+    </div>
+    <div class="item">
+      <b class="t">Wear your group colour on the top of your sprit.</b>
+      <span class="d">Yellow, blue or red band. Your group changes after each day, so check the list every morning. No band: 5 points. <span class="ref">SI 4.5.3</span></span>
+    </div>
+    <div class="item">
+      <b class="t">Orange flag = get ready.</b>
+      <span class="d">The committee boat shows an orange flag with one sound at least 5 minutes before a warning signal. <span class="ref">SI 4.3</span></span>
+    </div>
+    <div class="item">
+      <b class="t">Not your start? Stay in the waiting area.</b>
+      <span class="d">It is downwind of the start line, marked with yellow marks. Only sail up to the line after the group before you has started. <span class="ref">SI 9.2</span></span>
+    </div>
+    <div class="item">
+      <b class="t">Start within 4 minutes of your start signal.</b>
+      <span class="d">Later than that and you are scored DNS (Did Not Start), with no hearing. <span class="ref">SI 9.4</span></span>
+    </div>
+    <div class="item">
+      <b class="t">Finish within 15 minutes of the first boat.</b>
+      <span class="d">Otherwise you are scored DNF (Did Not Finish). Keep racing hard to the line. <span class="ref">SI 13.3</span></span>
+    </div>
+    <div class="item">
+      <b class="t">After you finish, get out of the way.</b>
+      <span class="d">Sail straight to the waiting area or to the harbour, and keep well clear of boats still racing or starting. <span class="ref">SI 9.3</span></span>
+    </div>
+    <div class="item safety">
+      <b class="t">"Everyone back to harbour" means now.</b>
+      <span class="d">When the committee boat shows the return-to-harbour signal (see Flags), sail in immediately. Ignoring it costs 10 points. <span class="ref">SI 19.2</span></span>
+    </div>
+    <div class="item safety">
+      <b class="t">The tracker button is an SOS button.</b>
+      <span class="d">The tracker stays on your boat all event. Press the button only if you are in real trouble. <span class="ref">App. VI</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FLAGS ============ -->
+<section id="flags">
+  <h2><span class="n">02</span>Flags you will see</h2>
+  <p class="lede">Flags ashore fly from the official flagpole, between 09:00 and 20:00. Flags on the water are on the committee boats.</p>
+
+  <div class="tools">
+    <button class="toggle" id="quizBtn" aria-pressed="false">Quiz me</button>
+    <span class="ref" id="quizHint">Hide the meanings and test yourself.</span>
+  </div>
+
+  <div class="flags">
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Flag D"><rect width="60" height="40" fill="#f4c20d"/><rect y="8" width="60" height="24" fill="#1b4fb3"/></svg>
+      <div><div class="where">Ashore</div><div class="name">Flag D</div>
+      <div class="means">You may go to the racing area. The warning signal comes at least 60 minutes later (or at the planned time, if that is later).</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="AP pennant"><defs><clipPath id="ap"><polygon points="0,3 60,14 60,26 0,37"/></clipPath></defs><g clip-path="url(#ap)"><rect width="60" height="40" fill="#fff"/><rect width="12" height="40" fill="#d42a2a"/><rect x="24" width="12" height="40" fill="#d42a2a"/><rect x="48" width="12" height="40" fill="#d42a2a"/></g><polygon points="0,3 60,14 60,26 0,37" fill="none" stroke="#99a" stroke-width=".6"/></svg>
+      <div><div class="where">Ashore</div><div class="name">AP (postponement)</div>
+      <div class="means">Racing is delayed. Stay ashore. When AP comes down, the warning is at least 60 minutes away, not 1 minute.</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Orange flag"><rect width="60" height="40" fill="#f2600c"/></svg>
+      <div><div class="where">On the water</div><div class="name">Orange flag</div>
+      <div class="means">Two jobs. With one sound: a race will begin soon (at least 5 minutes to the warning). It also marks both ends of the start line.</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Yellow, blue and red class flags"><rect width="20" height="40" fill="#f4c20d"/><rect x="20" width="20" height="40" fill="#1763d6"/><rect x="40" width="20" height="40" fill="#d42a2a"/></svg>
+      <div><div class="where">On the water</div><div class="name">Class flags: yellow, blue, red</div>
+      <div class="means">The colour of the flag shows whose start it is. It matches the band on your sprit. In the finals: yellow = Gold, blue = Silver, red = Bronze.</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Blue flag"><rect width="60" height="40" fill="#1763d6"/></svg>
+      <div><div class="where">On the water</div><div class="name">Blue flag</div>
+      <div class="means">Marks the finish line. You finish between the two committee boats showing blue flags.</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Green flag"><rect width="60" height="40" fill="#128a4a"/></svg>
+      <div><div class="where">On the water</div><div class="name">Green flag</div>
+      <div class="means">This boat belongs to the Race Committee. Jury boats fly a white flag with a black letter J. Measurers fly a white flag with the letter M.</div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Flag V"><rect width="60" height="40" fill="#fff" stroke="#99a" stroke-width=".6"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#d42a2a" stroke-width="7"/></svg>
+      <div><div class="where">On the water</div><div class="name">Flag V</div>
+      <div class="means">Coaches and support boats must help with safety.</div></div>
+    </div>
+    <div class="flag wide">
+      <div class="combo" aria-label="Return to harbour signal">
+        <div class="stack">
+          <div class="pair"><svg viewBox="0 0 60 40" role="img" aria-label="AP pennant"><defs><clipPath id="ap2"><polygon points="0,3 60,14 60,26 0,37"/></clipPath></defs><g clip-path="url(#ap2)"><rect width="60" height="40" fill="#fff"/><rect width="12" height="40" fill="#d42a2a"/><rect x="24" width="12" height="40" fill="#d42a2a"/><rect x="48" width="12" height="40" fill="#d42a2a"/></g><polygon points="0,3 60,14 60,26 0,37" fill="none" stroke="#99a" stroke-width=".6"/></svg><span>or</span><svg viewBox="0 0 60 40" role="img" aria-label="Flag N"><rect width="60" height="40" fill="#fff" stroke="#99a" stroke-width=".6"/><rect x="0" y="0" width="15" height="10" fill="#1b4fb3"/><rect x="30" y="0" width="15" height="10" fill="#1b4fb3"/><rect x="15" y="10" width="15" height="10" fill="#1b4fb3"/><rect x="45" y="10" width="15" height="10" fill="#1b4fb3"/><rect x="0" y="20" width="15" height="10" fill="#1b4fb3"/><rect x="30" y="20" width="15" height="10" fill="#1b4fb3"/><rect x="15" y="30" width="15" height="10" fill="#1b4fb3"/><rect x="45" y="30" width="15" height="10" fill="#1b4fb3"/></svg></div>
+          <div class="over">over</div>
+          <div class="pair"><svg viewBox="0 0 60 40" role="img" aria-label="Flag H"><rect width="60" height="40" fill="#d42a2a"/><rect width="30" height="40" fill="#fff"/><rect width="60" height="40" fill="none" stroke="#99a" stroke-width=".6"/></svg><span>or</span><svg viewBox="0 0 60 40" role="img" aria-label="Flag A"><polygon points="0,0 60,0 46,20 60,40 0,40" fill="#1b4fb3"/><rect width="30" height="40" fill="#fff"/><polygon points="0,0 60,0 46,20 60,40 0,40" fill="none" stroke="#99a" stroke-width=".6"/></svg></div>
+        </div>
+        <div class="plus">next to</div>
+        <div class="pair"><svg viewBox="0 0 60 40" role="img" aria-label="Flag V"><rect width="60" height="40" fill="#fff" stroke="#99a" stroke-width=".6"/><path d="M0,0 L60,40 M60,0 L0,40" stroke="#d42a2a" stroke-width="7"/></svg></div>
+      </div>
+      <div><div class="where">On the water</div><div class="name">Return to harbour</div>
+      <div class="means">AP or N on top, H or A underneath, and V next to them. All boats go back to the harbour immediately. 10 points if you do not. <span class="ref">SI 19.2</span></div></div>
+    </div>
+    <div class="flag">
+      <svg viewBox="0 0 60 40" role="img" aria-label="Flag B"><polygon points="0,0 60,0 46,20 60,40 0,40" fill="#d42a2a"/></svg>
+      <div><div class="where">Ashore</div><div class="name">Flag B</div>
+      <div class="means">A job for your coach: they must sign the checklist to confirm the whole team is back ashore. If they forget, each boat gets 5 points.</div></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ START ============ -->
+<section id="start">
+  <h2><span class="n">03</span>The start</h2>
+  <p class="lede">Three groups start one after the other. Know which one is yours.</p>
+
+  <div class="card">
+    <ul>
+      <li><b>Start line:</b> between the poles on two committee boats, each showing an <b>orange flag</b>.</li>
+      <li><b>Waiting area:</b> downwind (leeward) of the start line. Yellow marks show its upwind edge. Stay there until your turn.</li>
+      <li><b>Your turn:</b> you may approach the line only after the group before you has started.</li>
+      <li><b>Late start:</b> more than <b>4 minutes</b> after your start signal means DNS.</li>
+      <li><b>Over early?</b> Sail numbers of boats scored UFD or BFD may be shown on the committee boat later, once the last group's first boat has rounded mark 1.</li>
+    </ul>
+  </div>
+
+  <div class="extra">Not in these instructions: the countdown itself (warning, preparatory, start) follows the normal Racing Rules of Sailing. Your coach will tell you which preparatory flag to expect.</div>
+
+  <h3>The short codes</h3>
+  <table>
+    <tr><th>Code</th><th>What it means</th></tr>
+    <tr><td class="code">DNS</td><td>Did Not Start. Here: also if you start more than 4 minutes late.</td></tr>
+    <tr><td class="code">DNF</td><td>Did Not Finish. Here: also if you finish more than 15 minutes after the first boat.</td></tr>
+    <tr><td class="code">UFD</td><td>Over the line in the last minute under the U flag (Racing Rules, not explained in this document).</td></tr>
+    <tr><td class="code">BFD</td><td>Over the line in the last minute under the black flag (Racing Rules, not explained in this document).</td></tr>
+    <tr><td class="code">DSQ</td><td>Disqualified.</td></tr>
+  </table>
+</section>
+
+<!-- ============ COURSE ============ -->
+<section id="course">
+  <h2><span class="n">04</span>The course</h2>
+  <p class="lede">A sketch of the official diagram in Appendix III. It is not to scale. The wind comes from the top.</p>
+
+  <div class="map">
+  <svg viewBox="0 0 360 384" role="img" aria-label="Course sketch: start at the bottom right, upwind to mark 1, across to mark 2, downwind through the gate 3S and 3P, then upwind to the finish next to mark 2" font-family="Helvetica, Arial, sans-serif">
+    <!-- wind -->
+    <polygon points="150,14 210,14 180,40" fill="#12335a"/>
+    <text x="180" y="27" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">WIND</text>
+    <!-- restricted area -->
+    <rect x="322" y="46" width="30" height="196" fill="#d42a2a" fill-opacity=".16" stroke="#d42a2a" stroke-opacity=".5"/>
+    <text x="337" y="144" font-size="10" font-weight="700" fill="currentColor" text-anchor="middle" transform="rotate(-90 337 144)">RESTRICTED AREA</text>
+    <!-- waiting area -->
+    <rect x="212" y="268" width="100" height="40" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-dasharray="4 4"/>
+    <circle cx="212" cy="268" r="4" fill="#f4c20d" stroke="#8a6a00" stroke-width=".8"/>
+    <circle cx="312" cy="268" r="4" fill="#f4c20d" stroke="#8a6a00" stroke-width=".8"/>
+    <text x="262" y="292" font-size="10" font-weight="700" fill="currentColor" text-anchor="middle">WAITING AREA</text>
+    <!-- start line -->
+    <line x1="218" y1="246" x2="306" y2="246" stroke="#f2600c" stroke-width="3" stroke-dasharray="7 5"/>
+    <polygon points="210,252 218,236 226,252" fill="#f2600c"/>
+    <polygon points="298,252 306,236 314,252" fill="#f2600c"/>
+    <text x="262" y="238" font-size="11" font-weight="700" fill="#f2600c" text-anchor="middle">START</text>
+    <!-- leg 1: start to mark 1 -->
+    <line x1="262" y1="226" x2="262" y2="92" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="262,80 255,94 269,94" fill="currentColor"/>
+    <!-- leg 2: mark 1 to mark 2 -->
+    <line x1="240" y1="70" x2="124" y2="136" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="112,143 121.2,130.7 127.2,141.2" fill="currentColor"/>
+    <!-- leg 3: mark 2 down to the gate -->
+    <line x1="92" y1="176" x2="92" y2="282" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="92,294 85,280 99,280" fill="currentColor"/>
+    <!-- leg 4: gate up to the finish -->
+    <line x1="130" y1="296" x2="130" y2="192" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="130,180 123,194 137,194" fill="currentColor"/>
+    <!-- finish line -->
+    <line x1="112" y1="170" x2="152" y2="170" stroke="#1763d6" stroke-width="3" stroke-dasharray="6 4"/>
+    <polygon points="105,176 112,162 119,176" fill="#1763d6"/>
+    <polygon points="145,176 152,162 159,176" fill="#1763d6"/>
+    <text x="166" y="174" font-size="11" font-weight="700" fill="#1763d6">FINISH</text>
+    <!-- marks -->
+    <circle cx="262" cy="62" r="13" fill="#d42a2a"/><text x="262" y="66.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <circle cx="90" cy="152" r="13" fill="#d42a2a"/><text x="90" y="156.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <circle cx="84" cy="318" r="14" fill="#d42a2a"/><text x="84" y="322" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3S</text>
+    <circle cx="124" cy="318" r="14" fill="#d42a2a"/><text x="124" y="322" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3P</text>
+    <text x="104" y="350" font-size="10" fill="currentColor" text-anchor="middle">gate: sail between them</text>
+    <text x="180" y="374" font-size="10" fill="currentColor" fill-opacity=".75" text-anchor="middle">Support boats stay about 100 m outside the course.</text>
+  </svg>
+  </div>
+
+  <div class="course" role="img" aria-label="Course order: Start, mark 1, mark 2, gate 3P and 3S, finish">
+    <div class="leg start"><span class="m">START</span><span class="s">orange flags</span></div>
+    <span class="arrow">&rarr;</span>
+    <div class="leg mark"><span class="m">1</span><span class="s">leave to port</span></div>
+    <span class="arrow">&rarr;</span>
+    <div class="leg mark"><span class="m">2</span><span class="s">leave to port</span></div>
+    <span class="arrow">&rarr;</span>
+    <div class="leg mark"><span class="m">3P | 3S</span><span class="s">gate: sail between them</span></div>
+    <span class="arrow">&rarr;</span>
+    <div class="leg end"><span class="m">FINISH</span><span class="s">blue flags</span></div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <ul>
+      <li><b>"Leave to port"</b> means the mark is on your left side as you pass it.</li>
+      <li><b>The gate (3P and 3S):</b> 3P stays on your left, 3S on your right. So you go through the middle and choose which one to round.</li>
+      <li><b>If the gate is only one mark:</b> leave it to port.</li>
+      <li><b>Marks are red</b> inflatables. If the committee changes the course, the <b>new mark is yellow</b>.</li>
+      <li><b>Finish line:</b> between the poles on two committee boats showing <b>blue flags</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TIME ============ -->
+<section id="time">
+  <h2><span class="n">05</span>Time limits</h2>
+  <p class="lede">The numbers the race committee works with.</p>
+  <div class="nums">
+    <div class="num"><b>50 <small>min</small></b><span>Target time for a race. Only a guide.</span></div>
+    <div class="num"><b>30 <small>min</small></b><span>If no boat reaches mark 1 by then, the race is abandoned.</span></div>
+    <div class="num"><b>90 <small>min</small></b><span>Longest a race may take.</span></div>
+    <div class="num"><b>15 <small>min</small></b><span>Your window to finish after the first boat. Later = DNF.</span></div>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <ul>
+      <li><b>Each day:</b> first warning planned for <b>10:30</b>. Three races planned, and one extra race is possible.</li>
+      <li><b>Last scheduled day:</b> no warning signal after <b>15:30</b>.</li>
+      <li><b>Changes to the plan:</b> posted on the Official Notice Board at least 2 hours before the first warning of the day. Changes to the race schedule are posted by <b>20:00 the evening before</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ GROUPS ============ -->
+<section id="groups">
+  <h2><span class="n">06</span>Groups: how the regatta works</h2>
+  <p class="lede">The fleet is too big for one start line, so it is split up.</p>
+
+  <h3>Part 1: Qualifying (5 and 6 December)</h3>
+  <div class="dots">
+    <span class="dot"><i style="background:#f4c20d"></i>Yellow</span>
+    <span class="dot"><i style="background:#1763d6"></i>Blue</span>
+    <span class="dot"><i style="background:#d42a2a"></i>Red</span>
+  </div>
+  <div class="card">
+    <ul>
+      <li>Six qualifying races are planned.</li>
+      <li>Day 1 groups are published before <b>09:00 on 5 December</b>.</li>
+      <li>After each day you get a <b>new group</b>, based on the results at <b>20:00</b>. (Exception: if only one race was sailed on day 1.)</li>
+      <li>The pattern by ranking: 1st Yellow, 2nd Blue, 3rd Red, 4th Red, 5th Blue, 6th Yellow, 7th Yellow, 8th Blue, and so on. That keeps the groups equally strong.</li>
+      <li>You cannot ask for redress because of the group you were put in.</li>
+    </ul>
+  </div>
+
+  <h3>Part 2: Finals (from 7 December)</h3>
+  <div class="dots">
+    <span class="dot"><i style="background:#f4c20d"></i>Gold = yellow flag</span>
+    <span class="dot"><i style="background:#1763d6"></i>Silver = blue flag</span>
+    <span class="dot"><i style="background:#d42a2a"></i>Bronze = red flag</span>
+  </div>
+  <div class="card">
+    <ul>
+      <li>Six final races are planned.</li>
+      <li>The best-ranked boats after qualifying sail in <b>Gold</b>, the next in <b>Silver</b>, the rest in <b>Bronze</b>.</li>
+      <li>Finals start on 7 December only if every group has at least <b>4 races</b> by the end of 6 December. If not, qualifying continues.</li>
+      <li>If there are still fewer than 4 races at the end of 7 December, there are no finals at all.</li>
+      <li>Gold boats are ranked highest in the regatta.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ SCORING ============ -->
+<section id="scoring">
+  <h2><span class="n">07</span>Scoring</h2>
+  <p class="lede">Low points win: 1st place = 1 point, 2nd = 2 points, and so on.</p>
+  <div class="nums">
+    <div class="num"><b>2</b><span>Races needed for the regatta to count.</span></div>
+    <div class="num"><b>4</b><span>From 4 races on, your worst score is thrown out.</span></div>
+    <div class="num"><b>1</b><span>Discard only. One bad race is fine, two are not.</span></div>
+    <div class="num"><b>12</b><span>Races planned in total.</span></div>
+  </div>
+  <p style="margin-top:12px">Think your result is wrong? Your coach can fill in a <b>scoring enquiry form</b> on the virtual race office.</p>
+</section>
+
+<!-- ============ KIT ============ -->
+<section id="kit">
+  <h2><span class="n">08</span>Kit check: easy points to lose</h2>
+  <p class="lede">Measurers can check your boat, even on the water. These penalties are given without a hearing. Tick the list before you launch.</p>
+
+  <div class="pen p5">
+    <div class="head"><span>Organisation rules</span><span>5 points</span></div>
+    <div class="body"><ul class="check">
+      <li><input type="checkbox" id="k1"><label for="k1">Group colour band on the top of the sprit</label></li>
+      <li><input type="checkbox" id="k2"><label for="k2">Boat parked in my team's official spot</label></li>
+    </ul></div>
+  </div>
+
+  <div class="pen" style="border-color:var(--line)">
+    <div class="head" style="background:var(--navy2)"><span>Also required</span><span>all event</span></div>
+    <div class="body"><ul class="check">
+      <li><input type="checkbox" id="k3"><label for="k3">Event sticker on the bow</label></li>
+      <li><input type="checkbox" id="k4"><label for="k4">Tracker strapped to the air bag at the back of the boat (the "floating device"), as in the photo in Appendix VI</label></li>
+    </ul></div>
+  </div>
+
+  <div class="pen p10">
+    <div class="head"><span>Small class-rule mistakes</span><span>10 points</span></div>
+    <div class="body"><ul class="check">
+      <li><input type="checkbox" id="k5"><label for="k5">Bailer tied to the hull</label></li>
+      <li><input type="checkbox" id="k6"><label for="k6">Paddle tied to the hull</label></li>
+      <li><input type="checkbox" id="k7"><label for="k7">Daggerboard tied to the hull</label></li>
+      <li><input type="checkbox" id="k8"><label for="k8">Tow rope fastened to the mast thwart or mast step</label></li>
+      <li><input type="checkbox" id="k9"><label for="k9">Whistle attached to my buoyancy aid</label></li>
+      <li><input type="checkbox" id="k10"><label for="k10">Sail ties tight (none loose or missing)</label></li>
+      <li><input type="checkbox" id="k11"><label for="k11">Clew position and boom rings where they should be</label></li>
+    </ul></div>
+  </div>
+
+  <div class="pen p30">
+    <div class="head"><span>Bigger class-rule mistakes</span><span>30 points</span></div>
+    <div class="body"><ul>
+      <li>No bailer, paddle or tow rope on board at all</li>
+      <li>No whistle</li>
+      <li>No mast locking device</li>
+      <li>Sail outside the measurement bands</li>
+      <li>Two sail ties 15 mm or looser, or three or more 13 mm or looser</li>
+      <li>Clew position on the boom more than 120 mm</li>
+      <li>"Sail grips" 13 mm or looser (the document's words)</li>
+      <li>Repeating the 10-point mistakes</li>
+    </ul></div>
+  </div>
+
+  <div class="pen pdsq">
+    <div class="head"><span>Major</span><span>up to DSQ</span></div>
+    <div class="body"><ul>
+      <li>Using equipment that is not allowed</li>
+      <li>Repeating the 30-point mistakes</li>
+    </ul></div>
+  </div>
+
+  <h3>Sail ties and clew: the exact numbers</h3>
+  <table>
+    <tr><th>What the measurer finds</th><th>Penalty</th></tr>
+    <tr><td>One sail tie 15 mm or looser</td><td class="code">10 points</td></tr>
+    <tr><td>Two sail ties 13 mm or looser</td><td class="code">10 points</td></tr>
+    <tr><td>A sail tie lost by accident</td><td class="code">10 points</td></tr>
+    <tr><td>Clew position on the boom between 101 and 120 mm</td><td class="code">10 points</td></tr>
+    <tr><td>Rings sliding on the boom strops</td><td class="code">10 points</td></tr>
+    <tr><td>Two sail ties 15 mm or looser</td><td class="code">30 points</td></tr>
+    <tr><td>Three or more sail ties 13 mm or looser</td><td class="code">30 points</td></tr>
+    <tr><td>Clew position on the boom more than 120 mm</td><td class="code">30 points</td></tr>
+  </table>
+  <div class="checkit"><b>Check with your coach</b>The instructions call sail ties "shakes" and do not explain how the gap is measured. Ask your coach or the measurer to check your ties and clew before the first race. The tracker has its own penalty (see Coaches).</div>
+
+  <div class="card">
+    <ul>
+      <li><b>Broken gear?</b> You may only replace class-rule equipment with <b>written permission</b> from the technical committee. Tell your coach straight away.</li>
+      <li><b>Lost or damaged sticker?</b> Get a new one at the Race Office.</li>
+      <li><b>Chartered boat?</b> You may use a sail number different from the one belonging to the boat.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PROTEST ============ -->
+<section id="protest">
+  <h2><span class="n">09</span>Protests and the jury</h2>
+  <p class="lede">What to do if another boat breaks a rule against you.</p>
+  <div class="card">
+    <ul>
+      <li><b>Shout "Protest"</b> at the first reasonable chance.</li>
+      <li><b>Tell the race committee</b> at the finish line, right after you finish, which boats you are protesting. If you retire, tell them as soon as you can. <span class="ref">SI 1.2</span></li>
+      <li><b>Tell your coach</b> as soon as you are ashore. The form is filled in online on the virtual race office.</li>
+      <li><b>Deadline:</b> 60 minutes after the last race of the day finishes for your group (or after the committee signals no more racing). The exact time is posted on the Notice Board.</li>
+      <li><b>Hearings:</b> the timetable is posted within 30 minutes after the deadline. They take place in the protest committee rooms at the club.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <ul>
+      <li><b>Rule 42 (pumping, rocking, sculling):</b> the jury watches on the water and can penalise you there (Racing Rules, Appendix P). The list of penalised boats is posted on the Notice Board.</li>
+      <li><b>Tracker data</b> cannot be used by you as evidence in a protest.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ HELP ============ -->
+<section id="help">
+  <h2><span class="n">10</span>If something goes wrong</h2>
+  <p class="lede">Safety comes before any race.</p>
+
+  <div class="card">
+    <ul>
+      <li><b>Retiring from a race, or not going out?</b> Tell the race committee or the Race Office as soon as you can. Otherwise people will search for you.</li>
+      <li><b>Landed somewhere that is not the club and cannot get back?</b> Call one of the numbers below immediately. If you do not, your family can be asked to pay for the search.</li>
+      <li><b>In real danger on the water?</b> Press the button on your tracker. It sends an SOS.</li>
+      <li><b>Leaving and entering the port:</b> dinghies should be towed. Use the marked entrance and exit channel and follow the instructions of the control boats. Big ships use this port.</li>
+    </ul>
+  </div>
+
+  <div class="help">
+    <a class="tel" href="tel:+34971726848"><span class="who">Real Club Náutico de Palma</span><span class="numb">971 72 68 48</span><span class="vhf">VHF channel 09</span></a>
+    <a class="tel" href="tel:+34605825462"><span class="who">Race Committee</span><span class="numb">605 825 462</span><span class="vhf">VHF channel 69</span></a>
+    <a class="tel" href="tel:+34900202202"><span class="who">Maritime Rescue Coordination Centre</span><span class="numb">900 202 202</span><span class="vhf">VHF channel 10 or 16. A second number is printed under it without a label: 971 72 83 22</span></a>
+  </div>
+
+
+</section>
+
+<!-- ============ WHERE ============ -->
+<section id="where">
+  <h2><span class="n">11</span>Where things are</h2>
+  <p class="lede">Described from the drawings in Appendix I, II and IV. The drawings themselves are in the original instructions.</p>
+
+  <h3>At the club (Appendix I)</h3>
+  <div class="card">
+    <ul>
+      <li><b>Optimist boat park:</b> the green zone right next to the club building, plus the areas numbered 1, 2 and 3.</li>
+      <li><b>Launching ramps:</b> marked red on the map, beside the boat park.</li>
+      <li><b>Ground floor:</b> Race Office, sailors area and sailors tent, doctor, toilets and showers. The official notice board (TOA) is marked on this floor.</li>
+      <li><b>First floor:</b> Protest Committee room and Race Management.</li>
+    </ul>
+  </div>
+
+  <h3>Getting out of the port (Appendix IV)</h3>
+  <div class="card">
+    <ul>
+      <li>There is <b>one marked channel</b> for going out and coming back. Everyone uses it.</li>
+      <li>It leads from the club past the <b>commercial quay</b> (Muelle Comercial) and then out to open water past <b>two yellow marks</b>.</li>
+      <li>Dinghies should be <b>towed</b> through it. Do what the control boats tell you.</li>
+    </ul>
+  </div>
+
+  <h3>The racing area (Appendix II)</h3>
+  <div class="card">
+    <ul>
+      <li>The area is called <b>Alpha</b>. It lies in the Bay of Palma, east of the port, off the coast between Palma and Can Pastilla.</li>
+      <li>Position on the chart: <b>39° 31.846' N, 002° 40.233' E</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ COACH ============ -->
+<section id="coach">
+  <h2><span class="n">12</span>For coaches and team leaders</h2>
+  <p class="lede">Not your job as a sailor, but good to know who does what.</p>
+
+  <details>
+    <summary>Trackers</summary>
+    <div class="in"><ul>
+      <li>Team leaders collect the trackers at the Race Office on the morning of the first race day (available from 08:00 on 5 December).</li>
+      <li>Trackers stay on the boats for the whole event. The committee may collect them for charging.</li>
+      <li>After the last race day, team leaders return them before the protest time limit. A boat that retires from the event returns hers as soon as possible.</li>
+      <li>Penalty for not carrying, misusing or not returning a tracker: 5% of the fleet size added to the boat's finishing place in every race of that day, without a hearing.</li>
+    </ul></div>
+  </details>
+
+  <details>
+    <summary>Flag B: sign the team back in</summary>
+    <div class="in"><ul>
+      <li>When flag B is shown ashore, each coach or team leader signs the checklist within the protest time limit to confirm all team members are ashore.</li>
+      <li>Penalty: 5 points in the most recent race for the boats concerned, without a hearing.</li>
+    </ul></div>
+  </details>
+
+  <details>
+    <summary>Support boats on the water</summary>
+    <div class="in"><ul>
+      <li>From the first warning until all boats of each fleet have finished (or a postponement, general recall or abandonment), support boats stay outside the racing area, the start area and the finish area.</li>
+      <li>Racing area: the course plus 100 m. Start area: 75 m above and below the line and 200 m beyond each end. Finish area: 50 m in each direction.</li>
+      <li>To watch, move between leeward and windward along the port side of the course, about 100 m outside it, and stay out of the restricted area in Appendix III.</li>
+      <li>Breaking this can disqualify all boats linked to that support boat.</li>
+      <li>Flag V on the committee boat: support boats help with safety in their assigned zone. Section 19.4 shows four zones, A to D, around the course; the list of who covers which zone is on the Notice Board.</li>
+    </ul></div>
+  </details>
+
+  <details>
+    <summary>Where information is posted</summary>
+    <div class="in"><ul>
+      <li>Virtual Official Notice Board: <a href="https://www.trofeociutatdepalma.com/toa-virtual.php">trofeociutatdepalma.com/toa-virtual.php</a> (notices, hearing requests, scoring enquiries).</li>
+      <li>A Telegram channel may repeat notices: t.me/ciutatdepalma. A missed Telegram message is not grounds for redress.</li>
+      <li>At sea the race committee uses VHF channel 69.</li>
+      <li>Racing area "Alpha" is shown in Appendix II at 39° 31.846' N, 002° 40.233' E.</li>
+    </ul></div>
+  </details>
+</section>
+
+<!-- ============ GAPS ============ -->
+<section id="gaps">
+  <h2><span class="n">13</span>Checked, and still open</h2>
+  <p class="lede">Draft 3. Checked against pictures of pages 1 to 6 and 8 to 13 of the instructions.</p>
+
+  <h3>Checked</h3>
+  <div class="card">
+    <ul>
+      <li>The <b>course sketch</b> matches the official diagram, last year's instructions for this regatta and another 2025 Optimist championship. It is still a sketch: the diagram in Appendix III is the one that counts.</li>
+      <li>The <b>flag pictures</b> match the international signal flags, and the return-to-harbour signal is worded the same way as last year.</li>
+      <li>The <b>emergency numbers</b>, the <b>protest rule</b> and the <b>penalty numbers</b> were read from the page pictures.</li>
+    </ul>
+  </div>
+
+  <h3>Still open: ask your coach</h3>
+  <div class="card">
+    <ul>
+      <li>The date of the <b>last race day</b> is not written in the instructions.</li>
+      <li>The start <b>countdown and preparatory flag</b> are not in the instructions.</li>
+      <li>How the <b>sail tie gap</b> is measured, and what "sail grips" means in Appendix V.</li>
+      <li>The <b>maps</b> are described in words here. Look at the real drawings once before you launch.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  Made from "Sailing Instructions, 75th Trofeo Ciutat de Palma" (Real Club Náutico de Palma). Draft 3, 4 December 2026. Not an official document. The Sailing Instructions and the Official Notice Board are the only binding source.
+</footer>
+
+</main>
+
+<script>
+(function () {
+  // Quiz mode: blur the flag meanings until a card is tapped.
+  var btn = document.getElementById('quizBtn');
+  var hint = document.getElementById('quizHint');
+  var flags = document.querySelectorAll('.flag');
+  btn.addEventListener('click', function () {
+    var on = !document.body.classList.contains('quiz');
+    document.body.classList.toggle('quiz', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? 'Show all answers' : 'Quiz me';
+    hint.textContent = on ? 'Say the meaning out loud, then tap a flag to check.' : 'Hide the meanings and test yourself.';
+    flags.forEach(function (f) { f.classList.remove('open'); });
+  });
+  flags.forEach(function (f) {
+    f.addEventListener('click', function () {
+      if (document.body.classList.contains('quiz')) f.classList.toggle('open');
+    });
+  });
+
+  // Kit checklist: remember ticks on this device.
+  var KEY = 'tcp75-kit';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+  document.querySelectorAll('.check input').forEach(function (box) {
+    box.checked = !!saved[box.id];
+    box.addEventListener('change', function () {
+      saved[box.id] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
